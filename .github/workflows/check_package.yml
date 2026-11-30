@@ -11,13 +11,13 @@ jobs:
     name: Swift 5.7
     runs-on: macos-latest
     steps:
-    - uses: actions/checkout@v2
-    - uses: webfactory/ssh-agent@v0.7.0
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - uses: webfactory/ssh-agent@836c84ec59a0e7bc0eabc79988384eb567561ee2 # v0.7.0
       with:
           ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
           log-public-key: false
     - name: Setup Swift 5.7
-      uses: swift-actions/setup-swift@v1.23.0
+      uses: swift-actions/setup-swift@65540b95f51493d65f5e59e97dcef9629ddf11bf # v1.23.0
       with:
         swift-version: "5.7" 
     - name: Checkout couchbase-lite-ios-release-verify
@@ -31,13 +31,13 @@ jobs:
     name: Swift 5.8
     runs-on: macos-latest
     steps:
-    - uses: actions/checkout@v2
-    - uses: webfactory/ssh-agent@v0.7.0
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - uses: webfactory/ssh-agent@836c84ec59a0e7bc0eabc79988384eb567561ee2 # v0.7.0
       with:
           ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
           log-public-key: false
     - name: Setup Swift 5.8
-      uses: swift-actions/setup-swift@v1.23.0
+      uses: swift-actions/setup-swift@65540b95f51493d65f5e59e97dcef9629ddf11bf # v1.23.0
       with:
         swift-version: "5.8" 
     - name: Checkout couchbase-lite-ios-release-verify
